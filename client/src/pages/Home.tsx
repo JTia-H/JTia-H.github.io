@@ -63,11 +63,10 @@ export default function Home() {
             <p>
               I am a Ph.D. researcher in Chemical and Biological Engineering at The Hong Kong
               University of Science and Technology (HKUST), advised by{" "}
-              <a href={advisorChen} target="_blank" rel="noreferrer">Prof. Shensheng Chen</a>. My
-              research sits at the intersection of{" "}
-              <strong>AI for Science, statistical mechanics, and multi-scale molecular simulation</strong>,
-              building physics-informed machine learning frameworks to model and design complex
-              biomolecular and polymeric systems.
+              <a href={advisorChen} target="_blank" rel="noreferrer">Prof. Shensheng Chen</a>.
+              Combining a Computer Science background (B.Eng., BIT) with statistical biophysics
+              training (Ph.D., HKUST), I build physics-informed machine learning frameworks to model
+              and design complex biomolecular and polymeric systems.
             </p>
             <p>
               Currently, I focus on decoding the dynamic conformational thermodynamics and
