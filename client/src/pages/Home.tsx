@@ -155,7 +155,7 @@ export default function Home() {
             </li>
             <li>
               <span className="cv-list__main"><strong>Biomolecular Dynamics &amp; Formulation Physics</strong></span>
-              <span>Conformational sampling, intermolecular virial interactions (<em>B</em><sub>2</sub>), solubility, and phase behavior of flexible proteins, peptides, and polymers.</span>
+              <span>Conformational sampling, intermolecular virial interactions, solubility, and phase behavior of flexible proteins, peptides, and polymers.</span>
             </li>
             <li>
               <span className="cv-list__main"><strong>Inverse Design &amp; Closed-Loop Software</strong></span>
