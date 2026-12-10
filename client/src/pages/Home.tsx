@@ -21,6 +21,7 @@ const publications = [
     venue: "Angewandte Chemie International Edition, 63(39), e202408937",
     year: "2024",
     doiUrl: "https://doi.org/10.1002/anie.202408937",
+    codeUrl: "https://github.com/ShuSmeMat/MlCOFSyn",
   },
   {
     title:
