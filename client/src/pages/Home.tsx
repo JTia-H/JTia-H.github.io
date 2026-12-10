@@ -146,16 +146,20 @@ export default function Home() {
           </h2>
           <ul className="cv-list cv-list--compact">
             <li>
-              <span className="cv-list__main"><strong>Intrinsically Disordered Proteins and LLPS</strong></span>
-              <span>Conformational ensembles, collective biomolecular behavior, and physics-informed sequence modeling.</span>
+              <span className="cv-list__main"><strong>Generative &amp; Physics-Informed AI</strong></span>
+              <span>Thermodynamics-guided GNNs, diffusion/flow-matching models, Transformers, and PFNs for multi-scale molecular systems.</span>
             </li>
             <li>
-              <span className="cv-list__main"><strong>Coarse-Grained Force Fields</strong></span>
-              <span>Developing coarse-grained molecular dynamics models and ML-based coarse graining.</span>
+              <span className="cv-list__main"><strong>Multi-Scale Force Fields &amp; Generative PMFs</strong></span>
+              <span>Machine-learning coarse graining and generative explicit-solvent PMF modeling for accurate, scalable free-energy calculation.</span>
             </li>
             <li>
-              <span className="cv-list__main"><strong>Scientific Machine Learning</strong></span>
-              <span>Transformer, graph neural network, and diffusion approaches for molecular systems.</span>
+              <span className="cv-list__main"><strong>Biomolecular Dynamics &amp; Formulation Physics</strong></span>
+              <span>Conformational sampling, intermolecular virial interactions (<em>B</em><sub>2</sub>), solubility, and phase behavior of flexible proteins, peptides, and polymers.</span>
+            </li>
+            <li>
+              <span className="cv-list__main"><strong>Inverse Design &amp; Closed-Loop Software</strong></span>
+              <span>Symbolic equation discovery, active/Bayesian optimization, and open-source platforms linking molecular simulation with wet-lab synthesis.</span>
             </li>
           </ul>
         </section>
