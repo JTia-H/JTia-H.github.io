@@ -18,10 +18,9 @@ const publications = [
     title:
       "Taming Two-Dimensional Polymerization by a Machine-Learning Discovered Crystallization Model",
     authors: <><strong>J. Tian</strong>, K. A. Treaster, L. Xiong, Z. Wang, A. M. Evans, H. Li</>,
-    venue: "Angewandte Chemie, 136(39), e202408937",
+    venue: "Angewandte Chemie International Edition, 63(39), e202408937",
     year: "2024",
-    citations: "15 citations",
-    url: "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=z0qx-qMAAAAJ&citation_for_view=z0qx-qMAAAAJ:d1gkVwhDpl0C",
+    doiUrl: "https://doi.org/10.1002/anie.202408937",
   },
   {
     title:
@@ -29,8 +28,7 @@ const publications = [
     authors: <>L. Xiong, C. Fu, <strong>J. Tian</strong>, Y. Geng, L. Han, H. Zhang, H. Li</>,
     venue: "Chemical Science, 16(35), 15913–15925",
     year: "2025",
-    citations: "12 citations",
-    url: "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=z0qx-qMAAAAJ&citation_for_view=z0qx-qMAAAAJ:u5HHmVD_uO8C",
+    doiUrl: "https://doi.org/10.1039/d5sc02180d",
   },
   {
     title:
@@ -38,8 +36,8 @@ const publications = [
     authors: <>Y. Shi*, <strong>J. Tian</strong>*, H. Li</>,
     venue: "Journal of Chemical Information and Modeling, 65(12), 6027–6037",
     year: "2025",
-    citations: "4 citations",
-    url: "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=z0qx-qMAAAAJ&citation_for_view=z0qx-qMAAAAJ:u-x6o8ySG0sC",
+    doiUrl: "https://doi.org/10.1021/acs.jcim.5c00446",
+    codeUrl: "https://github.com/ShuSmeMat/MlCOFSyn",
   },
   {
     title:
@@ -47,8 +45,7 @@ const publications = [
     authors: <>L. Xiong, Z. Wang, <strong>J. Tian</strong>, K. Du, J.-L. Brédas, H. Li</>,
     venue: "Advanced Functional Materials, e22089",
     year: "2026",
-    citations: "",
-    url: "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=z0qx-qMAAAAJ&citation_for_view=z0qx-qMAAAAJ:2osOgNQ5qMEC",
+    doiUrl: "https://doi.org/10.1002/adfm.202522089",
   },
 ];
 
@@ -65,19 +62,18 @@ export default function Home() {
               University of Science and Technology (HKUST), advised by{" "}
               <a href={advisorChen} target="_blank" rel="noreferrer">Prof. Shensheng Chen</a>.
               Combining a Computer Science background (B.Eng., BIT) with statistical biophysics
-              training (Ph.D., HKUST), I build physics-informed machine learning frameworks to model
-              and design complex biomolecular and polymeric systems.
+              training (Ph.D., HKUST), I build physics-informed ML frameworks to model and design
+              biomolecular and polymeric systems.
             </p>
             <p>
-              Currently, I focus on decoding the dynamic conformational thermodynamics and
-              liquid–liquid phase separation (LLPS) of{" "}
-              <strong>intrinsically disordered proteins (IDPs)</strong>:
+              Currently, I focus on the conformational thermodynamics and liquid–liquid phase
+              separation (LLPS) of <strong>intrinsically disordered proteins (IDPs)</strong>:
             </p>
             <ul className="profile__list">
               <li>
-                <strong>Physics-Informed Neural Architectures:</strong> Developing graph neural
-                networks (<em>b</em><sub>2</sub>Net), Prior-Data Fitted Networks (PFNs), and
-                Transformer-based operators that embed explicit-solvent pair thermodynamics
+                <strong>Physics-Informed Neural Architectures:</strong> Developing GNNs
+                (<em>b</em><sub>2</sub>Net), Prior-Data Fitted Networks (PFNs), and Transformer
+                operators that embed explicit-solvent pair thermodynamics
                 (<em>b</em><sub>2,<em>ij</em></sub>) and polymer scaling physics to predict
                 multi-scale observables (<em>R</em><sub>g</sub>, <em>B</em><sub>2</sub>, ln{" "}
                 <em>c</em><sub>sat</sub>) without heuristic descriptors.
@@ -85,29 +81,25 @@ export default function Home() {
               <li>
                 <strong>Next-Gen Force Fields &amp; Generative PMFs:</strong> Designing transferable{" "}
                 <strong>coarse-grained (CG) force fields</strong> and{" "}
-                <strong>generative models for solvent-mediated potentials of mean force (PMFs)</strong>{" "}
-                to bridge atomistic hydration physics with high-throughput conformational sampling
-                and rational macromolecular design.
+                <strong>generative models for solvent-mediated PMFs</strong> to bridge atomistic
+                hydration physics with high-throughput sampling and macromolecular design.
               </li>
             </ul>
             <p>
               Previously, during my M.S. at Shanghai University with{" "}
               <a href={advisorLi} target="_blank" rel="noreferrer">Prof. Haoyuan Li</a>, I built
-              simulation-to-experiment ML pipelines for two-dimensional polymeric
-              materials—discovering interpretable non-classical crystallization equations from
-              kinetic Monte Carlo simulations (
+              simulation-to-experiment ML pipelines for 2D polymeric materials—discovering
+              interpretable non-classical crystallization equations from kMC simulations (
               <a href={negen1Url} target="_blank" rel="noreferrer">NEgen1</a>,{" "}
               <em>Angew. Chem. Int. Ed.</em>, 2024), shipping an open-source Bayesian inverse-design
               platform (
               <a href={mlcofsynUrl} target="_blank" rel="noreferrer">MlCOFSyn</a>,{" "}
-              <em>J. Chem. Inf. Model.</em>, 2025), and investigating atomistic mechanics and
-              transport (<em>Chem. Sci.</em>, 2025; <em>Adv. Funct. Mater.</em>, 2026).
+              <em>J. Chem. Inf. Model.</em>, 2025), and studying atomistic mechanics and transport (
+              <em>Chem. Sci.</em>, 2025; <em>Adv. Funct. Mater.</em>, 2026).
             </p>
             <p>
-              Across soft materials and disordered proteins, my goal is to turn rigorous physical
-              priors into{" "}
-              <strong>scalable foundation models, accurate molecular force fields, and production-ready computational pipelines</strong>{" "}
-              for real-world discovery.
+              My goal is to turn rigorous physical priors into{" "}
+              <strong>scalable foundation models, accurate force fields, and production-ready computational pipelines</strong>.
             </p>
             <div className="profile__links" aria-label="Academic links">
               <a href="mailto:jtianaq@connect.ust.hk">Email</a>
@@ -136,6 +128,9 @@ export default function Home() {
               <span>School of Computer Science &amp; Technology · Dual Degree in Economics</span>
             </li>
           </ul>
+          <p className="cv-tech-stack">
+            <strong>Technical Stack:</strong> PyTorch / PyG · JAX · OpenMM / GROMACS / LAMMPS · Bayesian Opt.
+          </p>
         </section>
 
         <section className="cv-section" id="research" aria-labelledby="research-title">
@@ -171,7 +166,7 @@ export default function Home() {
             </h2>
             <a href={scholarProfile} target="_blank" rel="noreferrer">Google Scholar ↗</a>
           </div>
-          <p className="section-note">* indicates equal contribution. Citation counts are linked to the public Scholar record.</p>
+          <p className="section-note">* indicates equal contribution.</p>
           <div className="publication-list">
             {publications.map((publication) => (
               <article className="publication-item" key={publication.title}>
@@ -180,9 +175,16 @@ export default function Home() {
                   <h3>{publication.title}</h3>
                   <p>{publication.authors}</p>
                   <p className="publication-item__venue">{publication.venue}</p>
-                  <a href={publication.url} target="_blank" rel="noreferrer">
-                    Google Scholar{publication.citations ? ` · ${publication.citations}` : ""} ↗
-                  </a>
+                  <div className="publication-item__actions">
+                    <a className="pub-btn" href={publication.doiUrl} target="_blank" rel="noreferrer">
+                      Paper (DOI) ↗
+                    </a>
+                    {publication.codeUrl && (
+                      <a className="pub-btn" href={publication.codeUrl} target="_blank" rel="noreferrer">
+                        Code ↗
+                      </a>
+                    )}
+                  </div>
                 </div>
               </article>
             ))}
