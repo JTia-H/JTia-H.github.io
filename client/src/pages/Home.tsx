@@ -163,34 +163,6 @@ export default function Home() {
           </ul>
         </section>
 
-        <section className="cv-section" id="ongoing-research" aria-labelledby="ongoing-research-title">
-          <h2 id="ongoing-research-title">Selected Ongoing Research</h2>
-          <ul className="cv-list cv-list--compact">
-            <li>
-              <span className="cv-list__main">
-                <strong><em>b</em><sub>2</sub>Net: Physics-Informed GNN for Multi-Scale Biomolecular Thermodynamics</strong>{" "}
-                (Manuscript in preparation, 2026)
-              </span>
-              <span>
-                Constructing a large-scale sequence–conformation dataset and an explicit-solvent{" "}
-                <em>b</em><sub>2,<em>ij</em></sub> physical graph operator for
-                zero-empirical-parameter prediction of cross-scale thermodynamic observables.
-              </span>
-            </li>
-            <li>
-              <span className="cv-list__main">
-                <strong>Generative Solvent-Mediated PMFs &amp; Transferable ML Coarse-Grained Force Fields</strong>{" "}
-                (Ongoing)
-              </span>
-              <span>
-                Learning explicit-solvent solvation free-energy surfaces and multi-scale
-                coarse-grained force-field parameterizations via flow-matching and diffusion
-                generative models.
-              </span>
-            </li>
-          </ul>
-        </section>
-
         <section className="cv-section publications" id="publications" aria-labelledby="publications-title">
           <div className="section-heading-row">
             <h2 id="publications-title" className="section-title">
