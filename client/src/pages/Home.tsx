@@ -8,7 +8,10 @@ const scholarProfile =
 const advisorChen =
   "https://scholar.google.com/citations?user=rODiYsoAAAAJ&hl=en";
 const advisorLi =
-  "https://scholar.google.com/citations?hl=zh-CN&user=x_z7k4QAAAAJ&view_op=list_works&sortby=pubdate";
+  "https://scholar.google.com/citations?hl=en&user=x_z7k4QAAAAJ&view_op=list_works&sortby=pubdate";
+const negen1Url =
+  "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z0qx-qMAAAAJ&citation_for_view=z0qx-qMAAAAJ:d1gkVwhDpl0C";
+const mlcofsynUrl = "https://github.com/ShuSmeMat/MlCOFSyn";
 
 const publications = [
   {
@@ -58,29 +61,54 @@ export default function Home() {
           <div className="profile__text">
             <h1 id="profile-name">Jiaxin Tian</h1>
             <p>
-              I am a Ph.D. student in Chemical &amp; Biological Engineering at
-              The Hong Kong University of Science and Technology, advised by{" "}
-              <a href={advisorChen} target="_blank" rel="noreferrer">Prof. Shensheng Chen</a>.
+              I am a Ph.D. researcher in Chemical and Biological Engineering at The Hong Kong
+              University of Science and Technology (HKUST), advised by{" "}
+              <a href={advisorChen} target="_blank" rel="noreferrer">Prof. Shensheng Chen</a>. My
+              research sits at the intersection of{" "}
+              <strong>AI for Science, statistical mechanics, and multi-scale molecular simulation</strong>,
+              building physics-informed machine learning frameworks to model and design complex
+              biomolecular and polymeric systems.
             </p>
             <p>
-              Previously, during my Master's study under the supervision of{" "}
-              <a href={advisorLi} target="_blank" rel="noreferrer">Prof. Haoyuan Li</a>, I pioneered
-              machine-learning-driven crystallization engines (such as{" "}
-              <a href={publications[0].url} target="_blank" rel="noreferrer">NEgen1</a>) and open-source
-              software platforms (such as{" "}
-              <a href={publications[2].url} target="_blank" rel="noreferrer">MlCOFSyn</a>) to model non-classical polymerization kinetics
-              and automate the synthesis of 2D Covalent Organic Frameworks (COFs).
+              Currently, I focus on decoding the dynamic conformational thermodynamics and
+              liquid–liquid phase separation (LLPS) of{" "}
+              <strong>intrinsically disordered proteins (IDPs)</strong>:
+            </p>
+            <ul className="profile__list">
+              <li>
+                <strong>Physics-Informed Neural Architectures:</strong> Developing graph neural
+                networks (<em>b</em><sub>2</sub>Net), Prior-Data Fitted Networks (PFNs), and
+                Transformer-based operators that embed explicit-solvent pair thermodynamics
+                (<em>b</em><sub>2,<em>ij</em></sub>) and polymer scaling physics to predict
+                multi-scale observables (<em>R</em><sub>g</sub>, <em>B</em><sub>2</sub>, ln{" "}
+                <em>c</em><sub>sat</sub>) without heuristic descriptors.
+              </li>
+              <li>
+                <strong>Next-Gen Force Fields &amp; Generative PMFs:</strong> Designing transferable{" "}
+                <strong>coarse-grained (CG) force fields</strong> and{" "}
+                <strong>generative models for solvent-mediated potentials of mean force (PMFs)</strong>{" "}
+                to bridge atomistic hydration physics with high-throughput conformational sampling
+                and rational macromolecular design.
+              </li>
+            </ul>
+            <p>
+              Previously, during my M.S. at Shanghai University with{" "}
+              <a href={advisorLi} target="_blank" rel="noreferrer">Prof. Haoyuan Li</a>, I built
+              simulation-to-experiment ML pipelines for two-dimensional polymeric
+              materials—discovering interpretable non-classical crystallization equations from
+              kinetic Monte Carlo simulations (
+              <a href={negen1Url} target="_blank" rel="noreferrer">NEgen1</a>,{" "}
+              <em>Angew. Chem. Int. Ed.</em>, 2024), shipping an open-source Bayesian inverse-design
+              platform (
+              <a href={mlcofsynUrl} target="_blank" rel="noreferrer">MlCOFSyn</a>,{" "}
+              <em>J. Chem. Inf. Model.</em>, 2025), and investigating atomistic mechanics and
+              transport (<em>Chem. Sci.</em>, 2025; <em>Adv. Funct. Mater.</em>, 2026).
             </p>
             <p>
-              I design Physics-Informed AI frameworks—leveraging Transformers, Prior-Data
-              Networks (PFNs), and Generative Models—to decode the complex landscapes of
-              Intrinsically Disordered Proteins (IDPs) and biomolecular condensates (LLPS).
-            </p>
-            <p>
-              By embedding thermodynamic and biophysical principles into advanced neural
-              architectures, my work translates fundamental molecular simulation techniques
-              into high-throughput pipelines for structural ensemble generation, virtual
-              screening, and rational drug design.
+              Across soft materials and disordered proteins, my goal is to turn rigorous physical
+              priors into{" "}
+              <strong>scalable foundation models, accurate molecular force fields, and production-ready computational pipelines</strong>{" "}
+              for real-world discovery.
             </p>
             <div className="profile__links" aria-label="Academic links">
               <a href="mailto:jtianaq@connect.ust.hk">Email</a>
