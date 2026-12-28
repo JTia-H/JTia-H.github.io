@@ -129,7 +129,7 @@ export default function Home() {
             </li>
           </ul>
           <p className="cv-tech-stack">
-            <strong>Technical Stack:</strong> PyTorch / PyG · OpenMM / GROMACS / LAMMPS · Bayesian Opt.
+            <strong>Technical Stack:</strong> PyTorch / PyG · OpenMM / GROMACS / LAMMPS · PMF &amp; Enhanced Sampling (ABF / Umbrella Sampling / Metadynamics) · Bayesian Opt.
           </p>
         </section>
 
