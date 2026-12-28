@@ -59,7 +59,7 @@ export default function Home() {
           <div className="profile__text">
             <h1 id="profile-name">Jiaxin Tian</h1>
             <p>
-              I am a Ph.D. researcher in Chemical and Biological Engineering at The Hong Kong
+              I am a Ph.D. student in Chemical and Biological Engineering at The Hong Kong
               University of Science and Technology (HKUST), advised by{" "}
               <a href={advisorChen} target="_blank" rel="noreferrer">Prof. Shensheng Chen</a>.
               Combining a Computer Science background (B.Eng., BIT) with statistical biophysics
