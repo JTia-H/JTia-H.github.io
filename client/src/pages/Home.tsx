@@ -72,11 +72,10 @@ export default function Home() {
             </p>
             <ul className="profile__list">
               <li>
-                <strong>Physics-Informed Neural Architectures:</strong> Developing GNNs
-                (<em>b</em><sub>2</sub>Net), Prior-Data Fitted Networks (PFNs), and Transformer
-                operators that embed explicit-solvent pair thermodynamics
-                (<em>b</em><sub>2,<em>ij</em></sub>) and polymer scaling physics to predict
-                multi-scale observables (<em>R</em><sub>g</sub>, <em>B</em><sub>2</sub>, ln{" "}
+                <strong>Interpretable Physics-Informed GNNs:</strong> Developing physically
+                transparent GNNs (<em>b</em><sub>2</sub>Net) that embed explicit-solvent pair
+                thermodynamics (<em>b</em><sub>2,<em>ij</em></sub>) and polymer scaling physics to
+                predict multi-scale observables (<em>R</em><sub>g</sub>, <em>B</em><sub>2</sub>, ln{" "}
                 <em>c</em><sub>sat</sub>) without heuristic descriptors.
               </li>
               <li>
@@ -130,7 +129,7 @@ export default function Home() {
             </li>
           </ul>
           <p className="cv-tech-stack">
-            <strong>Technical Stack:</strong> PyTorch / PyG · JAX · OpenMM / GROMACS / LAMMPS · Bayesian Opt.
+            <strong>Technical Stack:</strong> PyTorch / PyG · OpenMM / GROMACS / LAMMPS · Bayesian Opt.
           </p>
         </section>
 
@@ -142,7 +141,7 @@ export default function Home() {
           <ul className="cv-list cv-list--compact">
             <li>
               <span className="cv-list__main"><strong>Generative &amp; Physics-Informed AI</strong></span>
-              <span>Thermodynamics-guided GNNs, diffusion/flow-matching models, Transformers, and PFNs for multi-scale molecular systems.</span>
+              <span>Interpretable, thermodynamics-guided GNNs and diffusion/flow-matching models for multi-scale molecular systems.</span>
             </li>
             <li>
               <span className="cv-list__main"><strong>Multi-Scale Force Fields &amp; Generative PMFs</strong></span>
