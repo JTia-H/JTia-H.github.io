@@ -79,8 +79,8 @@ export default function Home() {
                 <em>c</em><sub>sat</sub>) without heuristic descriptors.
               </li>
               <li>
-                <strong>Next-Gen Force Fields &amp; Generative PMFs:</strong> Designing transferable{" "}
-                <strong>coarse-grained (CG) force fields</strong> and{" "}
+                <strong>Next-Gen Force Fields &amp; Generative PMFs:</strong> Designing bottom-up
+                soft-core <strong>coarse-grained (CG) force fields</strong> and{" "}
                 <strong>generative models for solvent-mediated PMFs</strong> to bridge atomistic
                 hydration physics with high-throughput sampling and macromolecular design.
               </li>
@@ -145,7 +145,7 @@ export default function Home() {
             </li>
             <li>
               <span className="cv-list__main"><strong>Multi-Scale Force Fields &amp; Generative PMFs</strong></span>
-              <span>Machine-learning coarse graining and generative explicit-solvent PMF modeling for accurate, scalable free-energy calculation.</span>
+              <span>Bottom-up, all-atom-derived soft-core coarse-grained force fields and generative explicit-solvent PMF modeling for fast, accurate free-energy calculation.</span>
             </li>
             <li>
               <span className="cv-list__main"><strong>Biomolecular Dynamics &amp; Formulation Physics</strong></span>
