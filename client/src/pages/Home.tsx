@@ -95,7 +95,8 @@ export default function Home() {
               platform (
               <a href={mlcofsynUrl} target="_blank" rel="noreferrer">MlCOFSyn</a>,{" "}
               <em>J. Chem. Inf. Model.</em>, 2025), and studying atomistic mechanics and transport (
-              <em>Chem. Sci.</em>, 2025; <em>Adv. Funct. Mater.</em>, 2026).
+              <em>Chem. Sci.</em>, 2025; <em>Adv. Funct. Mater.</em>, 2026), and developed visual
+              simulation software for photoresist modeling workflows.
             </p>
             <p>
               My goal is to turn rigorous physical priors into{" "}
